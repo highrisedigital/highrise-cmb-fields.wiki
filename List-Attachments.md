@@ -5,7 +5,7 @@ The List Attachments field will list all the attachments for the current post.
 ### Required Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
-* **type** 'email' (string) (required)
+* **type** 'list_attachments' (string) (required)
 
 ### Field Specific Args
 * **query** (array) WP_Query args.
