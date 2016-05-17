@@ -1,4 +1,4 @@
-The Post Radio field will provide a list of radio inputs to post objects matching the post query provided. By default this will output checkboxes for all posts.
+The User Radio field will provide a list of radio inputs to user objects matching th query provided. By default this will output checkboxes for all users.
 
 ## Args
 
